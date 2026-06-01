@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<body>
+<h3>Users List</h3>
+<!-- 
+<p th:text=" 'Size: ' + ${#lists.size(users_list)} " ></p>
+ -->
+<h3 th:text="${#lists.isEmpty(users_list)}" ></h3>
+
+
+<ul>
+
+<li th:each="user :${users_list}" th:if="${user}=='Mg Mg'" th:text="${user}" >
+
+
+</li>
+
+</ul>
+
+
+
+
+</body>
+</html>

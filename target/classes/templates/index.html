@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+<meta charset="ISO-8859-1">
+<title th:text=" 'Myanmar - ' + #{app.language.myanmar}" ></title>
+</head>
+<body>
+	<h3>index.html</h3>
+
+	<h3 th:text="${message}"></h3>
+	<h3 th:text="${#strings.toUpperCase(message)}"></h3>
+	<h3 th:text="${today}"></h3>
+	<h3 th:text="${#temporals.format(today, 'dd-MM-yyyy')}"></h3>
+	<br>
+	<h3 th:text="${today_date}"></h3>
+	<h3 th:text="${#dates.format(today_date, 'dd-MM-yyyy')}"></h3>
+
+	<p th:switch="${message}">
+
+		<span th:case="Spring"> SpringMVC </span>
+		<span th:case="SpringBoot"> Springboot </span>
+		<span th:case="*"> JDBC </span>
+
+	</p>
+
+
+
+
+</body>
+</html>
